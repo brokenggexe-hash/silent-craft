@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b111e;
+    user-select: none;
+    -webkit-user-select: none;
+    font-family: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', 'Liberation Mono', Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.mc-shadow {
+  text-shadow: 2px 2px 0px #1f1f1f;
+}
+
+.mc-shadow-sm {
+  text-shadow: 1px 1px 0px #1f1f1f;
+}
+
+.mc-panel {
+  background-color: #c6c6c6;
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  border-right: 3px solid #555555;
+  border-bottom: 3px solid #555555;
+  box-shadow: 0 0 0 2px #1a1a1a, 0 18px 40px rgba(0, 0, 0, 0.65);
+}
+
+.mc-slot {
+  background-color: #8b8b8b;
+  border-top: 2px solid #373737;
+  border-left: 2px solid #373737;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.mc-slot:hover {
+  background-color: #9e9e9e;
+}
+
+.mc-btn {
+  background-color: #707070;
+  color: #ffffff;
+  border-top: 2px solid #a8a8a8;
+  border-left: 2px solid #a8a8a8;
+  border-right: 2px solid #383838;
+  border-bottom: 2px solid #383838;
+  box-shadow: 0 0 0 2px #1a1a1a;
+  text-shadow: 2px 2px 0px #2a2a2a;
+  transition: background-color 80ms ease, transform 60ms ease;
+}
+
+.mc-btn:hover:not(:disabled) {
+  background-color: #6b88b5;
+  border-top-color: #a9c5f0;
+  border-left-color: #a9c5f0;
+  border-right-color: #364c6e;
+  border-bottom-color: #364c6e;
+  color: #ffffa0;
+}
+
+.mc-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.mc-btn:disabled {
+  background-color: #444444;
+  color: #888888;
+  border-top-color: #555555;
+  border-left-color: #555555;
+  cursor: not-allowed;
+}

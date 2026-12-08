@@ -1,0 +1,6 @@
+{
+  "name": "SILENT CRAFT",
+  "description": "A browser-based 3D voxel survival sandbox inspired by classic block-building adventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
